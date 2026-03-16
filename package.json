@@ -1,5 +1,5 @@
 {
-  "name": "gorgamojsh",
+  "name": "hausjgeist",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -8,18 +8,18 @@
   "author": "TrooperMaXX",
   "license": "ISC",
   "dependencies": {
-    "discord.js": "^14.14.1"
+    "discord.js": "^14.25.1"
   },
   "devDependencies": {
-    "eslint": "^8.38.0"
+    "eslint": "^10.0.3"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TrooperMaXX/GorgamoJSh.git"
+    "url": "git+https://github.com/TrooperMaXX/HauJsGeist.git"
   },
   "bugs": {
-    "url": "https://github.com/TrooperMaXX/GorgamoJSh/issues"
+    "url": "https://github.com/TrooperMaXX/HauJsGeist/issues"
   },
-  "homepage": "https://github.com/TrooperMaXX/GorgamoJSh#readme",
+  "homepage": "https://github.com/TrooperMaXX/HauJsGeist#readme",
   "description": ""
 }
